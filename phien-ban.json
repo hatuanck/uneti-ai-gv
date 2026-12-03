@@ -1,7 +1,7 @@
 {
- "phien_ban": "1.2.2",
- "sha256": "f3fba9e64fbbb209e9e951db976a2f3944f53aac697426128aa8155fc979e25f",
+ "phien_ban": "1.2.3",
+ "sha256": "33383e199b2bceb0aafb606d38b484fed60b6f063a5c2372ec4447eff4f6e280",
  "zip_url": "https://hatuanck.github.io/uneti-ai-gv/UNETI-AI-Giang-vien-macOS.zip",
- "ngay": "29/11/2026",
- "ghi_chu": "1.2.2: Thêm sẵn mẫu kết nối Grok (xAI), Mistral, Qwen, Kimi, GLM, Perplexity, LM Studio; model không nhận công cụ tự chuyển sang chỉ trò chuyện.\n1.2.1: Trang tải phần mềm; cẩm nang chữ 12pt; tự cập nhật từ trang tải; thanh ô nhập gọn một dòng.\n1.2.0: Lệnh /new /stop /usage /compact /plan /goal; hỏi riêng cộng sự bằng @; chọn model và mức suy nghĩ cho từng lượt; tua lại, hoàn tác tệp, nén hội thoại; soạn ghi chú, nhật ký hôm nay; tạo, sửa quy trình và lịch sử chạy; việc của tôi và bộ lọc nhiệm vụ; khởi động cùng Windows; tiết kiệm token, ngân sách tháng; xóa brain vào thùng rác.\n1.1.0: Kênh Admin và Chatbot qua Telegram, Zalo; Webhook; Kết nối dịch vụ (MCP); Tự học; Mạng nơ-ron; Model việc nền; Link chia sẻ; Sao lưu GitHub; Xác thực 2 lớp; Truy cập từ xa; Tự cập nhật; Giọng nói; Linh vật; bộ cài macOS thử nghiệm."
+ "ngay": "03/12/2026",
+ "ghi_chu": "1.2.3: Biểu tượng \"UNETI AI Giảng viên\" tạo đúng cả khi Desktop nằm trong OneDrive hoặc đường dẫn có tiếng Việt; cửa sổ cài ghi rõ nơi đặt biểu tượng; ghi nhật ký cài đặt.\n1.2.2: Thêm sẵn mẫu kết nối Grok (xAI), Mistral, Qwen, Kimi, GLM, Perplexity, LM Studio; model không nhận công cụ tự chuyển sang chỉ trò chuyện.\n1.2.1: Trang tải phần mềm; cẩm nang chữ 12pt; tự cập nhật từ trang tải; thanh ô nhập gọn một dòng.\n1.2.0: Lệnh /new /stop /usage /compact /plan /goal; hỏi riêng cộng sự bằng @; chọn model và mức suy nghĩ cho từng lượt; tua lại, hoàn tác tệp, nén hội thoại; soạn ghi chú, nhật ký hôm nay; tạo, sửa quy trình và lịch sử chạy; việc của tôi và bộ lọc nhiệm vụ; khởi động cùng Windows; tiết kiệm token, ngân sách tháng; xóa brain vào thùng rác.\n1.1.0: Kênh Admin và Chatbot qua Telegram, Zalo; Webhook; Kết nối dịch vụ (MCP); Tự học; Mạng nơ-ron; Model việc nền; Link chia sẻ; Sao lưu GitHub; Xác thực 2 lớp; Truy cập từ xa; Tự cập nhật; Giọng nói; Linh vật; bộ cài macOS thử nghiệm."
 }
